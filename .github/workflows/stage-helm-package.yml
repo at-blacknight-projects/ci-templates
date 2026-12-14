@@ -28,7 +28,7 @@ on:
         description: Helm version.
         type: string
         # renovate: datasource=github-releases depName=helm/helm
-        default: v3.22.1
+        default: v3.22.2
       oci-registry:
         description: OCI destination, e.g. oci://ghcr.io/example/charts. Empty means oci://ghcr.io/<owner>/charts; "none" skips OCI.
         type: string
