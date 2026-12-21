@@ -190,7 +190,7 @@ jobs:
           URL: ${{ inputs.windows-url || format('{0}/{1}', github.server_url, github.repository) }}
         run: |
           # renovate: datasource=github-releases depName=ebourg/jsign
-          jsign=7.6
+          jsign=7.7
           curl -fsSL -o "$RUNNER_TEMP/jsign.jar" "https://github.com/ebourg/jsign/releases/download/${jsign}/jsign-${jsign}.jar"
           # Passwords and tokens go to jsign as env:NAME, never on the command line.
           args=(--tsaurl "$TSA" --tsmode RFC3161 --name "$DESCRIPTION" --url "$URL")
